@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>YING LINGLIN (MC659070) — Data Science Portfolio</title>
+  <style>
+    :root {
+      --navy: #0f1e36;
+      --slate: #334155;
+      --muted: #64748b;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --border: #e2e8f0;
+      --teal: #0d9488;
+      --teal-soft: #f0fdfa;
+      --amber: #d97706;
+      --amber-soft: #fffbeb;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      color: var(--slate);
+      background: var(--bg);
+      line-height: 1.65;
+    }
+    header {
+      background: linear-gradient(135deg, var(--navy) 0%, #1b3358 100%);
+      color: #fff;
+      padding: 3.5rem 1.5rem 3rem;
+      border-bottom: 4px solid var(--teal);
+    }
+    .container { max-width: 980px; margin: 0 auto; padding: 0 1.25rem; }
+    .kicker {
+      color: #5eead4;
+      font-weight: 700;
+      font-size: 0.85rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+    header h1 { margin: 0.5rem 0 0.6rem; font-size: 2.2rem; line-height: 1.2; }
+    header p { margin: 0; color: #cbd5e1; max-width: 720px; font-size: 1.05rem; }
+    .hero-links { margin-top: 1.4rem; display: flex; flex-wrap: wrap; gap: 0.75rem; }
+    .btn {
+      display: inline-block;
+      padding: 0.55rem 1.1rem;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.92rem;
+    }
+    .btn-primary { background: var(--teal); color: #fff; }
+    .btn-secondary { background: rgba(255,255,255,0.12); color: #fff; border: 1px solid rgba(255,255,255,0.28); }
+    main { padding: 2.2rem 0 4rem; }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.75rem;
+      margin-bottom: 1.5rem;
+    }
+    h2 {
+      margin-top: 0;
+      color: var(--navy);
+      font-size: 1.45rem;
+      border-bottom: 2px solid var(--border);
+      padding-bottom: 0.45rem;
+    }
+    h3 { color: var(--navy); margin-top: 1.4rem; margin-bottom: 0.5rem; font-size: 1.12rem; }
+    .skills-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.55rem;
+      margin-top: 0.8rem;
+    }
+    .tag {
+      background: var(--teal-soft);
+      color: #0f766e;
+      border: 1px solid #99f6e4;
+      padding: 0.32rem 0.75rem;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      font-weight: 600;
+    }
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 0.9rem;
+      margin: 1.2rem 0;
+    }
+    .kpi {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--teal);
+      border-radius: 8px;
+      padding: 0.9rem 1rem;
+    }
+    .kpi strong { display: block; font-size: 1.45rem; color: var(--navy); }
+    .kpi span { font-size: 0.86rem; color: var(--muted); }
+    .fig-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+      gap: 1.25rem;
+      margin: 1.25rem 0;
+    }
+    figure {
+      margin: 0;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 0.85rem;
+    }
+    figure img {
+      width: 100%;
+      height: auto;
+      border-radius: 6px;
+      display: block;
+      background: #fff;
+    }
+    figcaption {
+      margin-top: 0.65rem;
+      font-size: 0.88rem;
+      color: var(--slate);
+    }
+    .callout {
+      background: var(--amber-soft);
+      border-left: 4px solid var(--amber);
+      padding: 0.9rem 1.1rem;
+      border-radius: 6px;
+      margin: 1rem 0;
+      font-size: 0.95rem;
+    }
+    .status-badge {
+      display: inline-block;
+      background: #dcfce7;
+      color: #166534;
+      font-weight: 700;
+      font-size: 0.82rem;
+      padding: 0.22rem 0.65rem;
+      border-radius: 999px;
+      margin-left: 0.5rem;
+      vertical-align: middle;
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.88rem;
+      padding: 1.5rem 1rem 2.5rem;
+      border-top: 1px solid var(--border);
+    }
+    a { color: var(--teal); }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="kicker">University of Macau · CISC7204 Data Science &amp; Data Visualization</div>
+      <h1>Ying Linglin (MC659070) — Data Science Portfolio</h1>
+      <p>Turning large-scale, messy real-world datasets into verified, reproducible analyses and honest visual stories for technical and non-technical audiences.</p>
+      <div class="hero-links">
+        <a class="btn btn-primary" href="https://youtu.be/Tvy2kr31WI4" target="_blank" rel="noopener">Watch 4-Min Technical Demo Video</a>
+        <a class="btn btn-secondary" href="https://github.com/Zengzr659221/data-science-project" target="_blank" rel="noopener">View Team GitHub Repository</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="about">
+      <h2>About Me</h2>
+      <p>
+        I am <strong>Ying Linglin</strong> (Student ID: <code>MC659070</code>), a graduate student in CISC7204 (Class E – Team 03) at the University of Macau.
+        My work focuses on bridging rigorous data verification—auditing raw schemas, spatial-temporal anomalies, and statistical confounders—with clear,
+        principled data storytelling guided by Alberto Cairo's visual design framework (<em>truthful, functional, beautiful, and insightful</em>).
+      </p>
+      <h3>Technical Skills</h3>
+      <div class="skills-grid">
+        <span class="tag">Python (NumPy / Pandas / SciPy)</span>
+        <span class="tag">Large-Scale Data Wrangling</span>
+        <span class="tag">Spatiotemporal &amp; OD Analysis</span>
+        <span class="tag">DBSCAN &amp; KD-Tree Map Matching</span>
+        <span class="tag">OpenStreetMap (Overpass) &amp; ERA5 Audit</span>
+        <span class="tag">Matplotlib &amp; Offline ECharts Dashboards</span>
+        <span class="tag">Data Storytelling &amp; Technical Reporting</span>
+        <span class="tag">GitHub &amp; Reproducible Workflows</span>
+      </div>
+    </section>
+
+    <section id="featured-project">
+      <h2>
+        Featured Project: Jinan Taxi Spatiotemporal Feature Extraction &amp; Visualization
+        <span class="status-badge">Core Complete · 1 Animation Item Documented</span>
+      </h2>
+
+      <div class="kpi-grid">
+        <div class="kpi"><strong>243 M → 1.40 M</strong><span>Raw GPS rows cleaned to valid OD trips</span></div>
+        <div class="kpi"><strong>~7,400 Taxis</strong><span>7 days (12–18 Sept 2013), de-identified</span></div>
+        <div class="kpi"><strong>97.7% / 4.4 m</strong><span>OSM map matching rate &amp; median offset</span></div>
+        <div class="kpi"><strong>−0.55 → +0.37</strong><span>Humidity correlation flip after diurnal control</span></div>
+      </div>
+
+      <h3>Research Question</h3>
+      <p>
+        <em>Which temporal and spatial regularities shape Jinan taxi travel between 12 and 18 September 2013, and how can we present them clearly and honestly to non-technical audiences?</em>
+        Specifically, we investigated: (1) weekday vs. weekend demand rhythms and supply-side shift changes, (2) spatial concentration of boarding hotspots, and (3) whether raw road counts and length-normalized per-kilometer intensities identify the same priority corridors after map matching.
+      </p>
+
+      <h3>My Role &amp; Approach</h3>
+      <p>
+        Serving as <strong>Team Reporter &amp; Proposal Lead</strong> in Class E – Team 03, I authored our 14-page Project Proposal, integrated all six members' work into the Team Final Report, and evaluated our featured Road Taxi Speed visual (Figure 8) against Alberto Cairo's four principles. Alongside reporting, I built an independent 13-script Python verification pipeline (cleaning swapped <code>LAT/LON</code> headers, restoring scaled coordinates, decoding bitwise <code>TFLAG</code> occupancy, deduplicating 12–14 Sept records, downloading 107,334 urban OpenStreetMap road segments via Overpass API, cross-checking weather with Open-Meteo ERA5, and prototyping a zero-dependency 2 MB offline ECharts dashboard).
+      </p>
+
+      <h3>Key Visualizations &amp; Verified Findings</h3>
+      <div class="fig-grid">
+        <figure>
+          <img src="images/01_daily_profile_shift_change.png" alt="Average hourly Jinan taxi demand profile showing weekday vs weekend and the 17:00 shift-change trough" />
+          <figcaption>
+            <strong>1. Supply vs. Demand (17:00 Shift-Change Trap):</strong> Hourly demand troughs near 04:00 (~1,300 trips/h) and peaks at 21:00–22:00 (~12,800). The sharp weekday dip at 17:00 (~7,200) reflects driver shift changes reducing taxi supply—not weak passenger demand.
+          </figcaption>
+        </figure>
+        <figure>
+          <img src="images/02_road_segment_flow.png" alt="Map-matched Jinan road network colored by log pickup and drop-off volume" />
+          <figcaption>
+            <strong>2. Raw Counts vs. Per-km Intensity:</strong> The busiest 1% of OSM road segments handle 24.9% of all events. While 90.7 km Jingshi Road leads raw volume, length-normalized intensity puts Chezhan Street outside Jinan Railway Station first at 79,587 events/km.
+          </figcaption>
+        </figure>
+        <figure>
+          <img src="images/03_humidity_residual_reversal.png" alt="Scatter plot of demand residual vs humidity residual showing r = +0.370 after removing the 24-hour daily cycle" />
+          <figcaption>
+            <strong>3. Diurnal Confounding Reversal:</strong> Naive hourly humidity correlates negatively with demand (<em>r</em> = −0.547) purely because afternoons are dry and busy while nights are humid and quiet. Stripping the 24-hour cycle flips the relationship to <em>r</em> = +0.370 (<em>n</em> = 168).
+          </figcaption>
+        </figure>
+        <figure>
+          <img src="images/04_map_matching_verification.png" alt="Before and after geometric map matching showing raw red GPS fixes snapped onto the blue OSM road centerline" />
+          <figcaption>
+            <strong>4. OSM Road Network Fix &amp; Map Matching:</strong> Replacing a bundled eastern-suburb sample (0.82% coverage) with 107,334 urban OSM segments achieved a 97.7% OD match rate and 4.4 m median offset across 2.81 million pickup/drop-off points.
+          </figcaption>
+        </figure>
+      </div>
+
+      <h3>Limitations &amp; Project Status</h3>
+      <div class="callout">
+        <strong>Honest Scope &amp; Limitations:</strong>
+        (1) The dataset is a single dry week (12–18 Sept 2013; ERA5 confirmed only 1.8 mm trace drizzle), so seasonal patterns and wet-weather behavior remain untested.
+        (2) Coordinate transformations, GPS drift near dense buildings, and DBSCAN parameters introduce minor spatial approximations.
+        (3) <strong>Project Status:</strong> All core cleaning, OD extraction, spatial/weather analysis, static figures, notebook, and the 12 Sept dynamic heatmap are complete; extending the dynamic heatmap animation across 13–18 Sept remains documented as future work due to per-day export time constraints at pipeline freeze.
+      </div>
+
+      <h3>Responsible Sharing &amp; Links</h3>
+      <ul>
+        <li><strong>Privacy &amp; Ethics:</strong> All vehicle identifiers in the Jinan GPS dataset are de-identified; no personal data, API keys, credentials, or restricted raw multi-gigabyte archives are exposed in this public portfolio.</li>
+        <li><strong>Individual Demo Video (≤ 5 min):</strong> <a href="https://youtu.be/Tvy2kr31WI4" target="_blank" rel="noopener">https://youtu.be/Tvy2kr31WI4</a></li>
+        <li><strong>Team Code Repository:</strong> <a href="https://github.com/Zengzr659221/data-science-project" target="_blank" rel="noopener">https://github.com/Zengzr659221/data-science-project</a></li>
+      </ul>
+    </section>
+
+    <section id="feedback">
+      <h2>Peer Review &amp; Iterative Improvements</h2>
+      <p>
+        In line with responsible portfolio publishing and teammate review feedback from Class E – Team 03:
+      </p>
+      <ul>
+        <li>Added explicit non-zero axis disclosures (e.g., 10–26 km/h on Figure 8) and clear units/log-scale labels on all charts to uphold Alberto Cairo's truthfulness standard.</li>
+        <li>Verified every external link, anonymized dataset attribution, and offline visualization asset before release so readers can inspect all findings without broken third-party map keys.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2026 Ying Linglin (MC659070) · University of Macau · CISC7204 Data Science and Data Visualization
+  </footer>
+</body>
+</html>
