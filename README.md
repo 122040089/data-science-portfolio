@@ -24,3 +24,6 @@ Welcome to my GitHub Pages Data Science Portfolio for **CISC7204 Data Science an
 
 ## Responsible Sharing Check
 No passwords, API keys, personal identifiers, or restricted multi-gigabyte raw files are published in this repository.
+
+## Peer Feedback Revision Log
+- Clarified chart units, log-scale legends, and non-zero vertical axis disclosure (Figure 8) following Class E – Team 03 peer review.
